@@ -5,7 +5,7 @@
 This dataset consists of **2461** instances that belong to 3 classes: Reticulocytes, Erythrocytes, and Unknown background objects.
 
 
-<img src="https://github.com/Rabiah86/Animal2Human/blob/main/SampleImages/count.png" width="500" height="500">
+<img src="https://github.com/Rabiah86/Animal2Human/blob/main/SampleImages/count.png" width="450" height="450">
 
 
 **Microscope:** Nikon ECLIPSE E100 
