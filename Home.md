@@ -32,6 +32,20 @@ This dataset consists of **2461** instances that belong to 3 classes: Reticulocy
 
 Two types of data instances are available for research purposes:
 1. Annotated cropped cell images
+<img src="https://github.com/Rabiah86/Animal2Human/blob/main/SampleImages/C0399C.jpg" width="150" height="150">
+<img src="https://github.com/Rabiah86/Animal2Human/blob/main/SampleImages/C0403.jpg" width="150" height="150">
+<img src="https://github.com/Rabiah86/Animal2Human/blob/main/SampleImages/10_0020.png" width="150" height="150">
+
+
+
+<img src="https://github.com/Rabiah86/Animal2Human/blob/main/SampleImages/10_C0365.jpg" width="150" height="150">
+<img src="https://github.com/Rabiah86/Animal2Human/blob/main/SampleImages/15_C0428.jpg" width="150" height="150">
+<img src="https://github.com/Rabiah86/Animal2Human/blob/main/SampleImages/1_C0197.jpg" width="150" height="150">
+
+
+
+
+
 
 
 2. Whole slide reticulocyte smears: more than 500 unannotated whole smears 
