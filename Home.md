@@ -1,0 +1,43 @@
+### Welcome to the Animal2Human wiki!
+**The CENPARMI human reticulocyte dataset** is an image dataset for classification problems. 
+
+
+This dataset consists of **2461** instances that belong to 3 classes: Reticulocytes, Erythrocytes, and Unknown background objects.
+
+
+**Microscope:** Nikon ECLIPSE E100 
+
+
+**Magnification:** 1000X
+
+
+**Stain:** New methylene blue stain
+
+
+**Digital Camera:** AmScope MU1400 14MP Digital Microscope Camera
+
+
+**Location:** Qudah Consulting Laboratories - Irbid - Jordan 
+
+
+**Data collection period:** February - May 2021
+
+
+**Publication:** "Can Animal Medical Data be a Possible Solution for Human Medical Data Scarcity? Rabiah Al-Qudah, Ching Y. Suen", _In progress_ 
+
+## In order to get the dataset, kindly, fill the consent form on : 
+
+# Data instances details: 
+
+
+Two types of data instances are available for research purposes:
+1. Annotated cropped cell images
+
+
+2. Whole slide reticulocyte smears: more than 500 unannotated whole smears 
+
+
+
+
+
+
