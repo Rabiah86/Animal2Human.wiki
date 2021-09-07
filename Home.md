@@ -28,7 +28,7 @@ This dataset consists of **2461** instances that belong to 3 classes: Reticulocy
 
 **Publication:** "Can Animal Medical Data be a Possible Solution for Human Medical Data Scarcity? Rabiah Al-Qudah, Ching Y. Suen", _In progress_ 
 
-## In order to get the dataset, kindly, fill the consent form on : 
+## In order to get the dataset, kindly, fill the following consent form:  https://forms.gle/fFYFvgebaQotooDQ6
 
 # Data instances details: 
 
