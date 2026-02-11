@@ -26,7 +26,8 @@ This dataset consists of **2461** instances that belong to 3 classes: Reticulocy
 **Data collection period:** February - May 2021
 
 
-**Publication:** "Can Animal Medical Data be a Possible Solution for Human Medical Data Scarcity? Rabiah Al-Qudah, Ching Y. Suen", _In progress_ 
+**Publication:** R. A. Al-Qudah and C. Y. Suen, "A Data-Centric Approach to Investigate the Feasibility of Utilizing Animal Medical Data as a Solution for Human Medical Data Scarcity," in IEEE Access, vol. 12, pp. 163326-163337, 2024, doi: 10.1109/ACCESS.2024.3487851.
+
 
 ## In order to get the dataset, kindly, fill the following consent form:  https://forms.gle/fFYFvgebaQotooDQ6
 
